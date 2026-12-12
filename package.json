@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-thermometric-scales-and-calibration",
+  "version": "1.0.0",
+  "description": "Thermometric scales in Arabic: converting between Celsius, kelvin and Fahrenheit, calibrating a thermometer from two fixed points, and the uncertainty that follows",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "temperature", "calibration", "thermometer", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
